@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+    <title>project 3-Bootstrap</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/all.css">
+<!-- Latest compiled and minified CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playwrite+US+Modern:wght@100..400&display=swap" rel="stylesheet">
+<script src='https://kit.fontawesome.com/a076d05399.js' crossorigin='anonymous'></script>
+ <meta charset="UTF-8">
+</head>
+<body>
+   <header>
+    <nav class="navbar navbar-expand-lg bg-light navbar-light px-3 fixed-top">
+    <div class="container-fluid">
+      <i class='fas fa-coffee' style='font-size:36px;color:#746557'></i>
+      <!-- <i class="bi bi-cup-hot col_yellow"  alt="coffee logo" width="50px" height="50px"></i> -->
+        <!-- <img src="image/coffee-logo-clipart-xl.png" alt="coffee logo" width="50px" height="50px">  -->
+    <a class="navbar-brand  fs-3 border-end border-secondary pe-3 border-2" href="#" style="color: rgb(56, 58, 65);">
+        <b>&nbsp; Costa Coffee</b></a>
+ <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="collapsibleNavbar">
+      <ul class="navbar-nav me-auto mb-lg-0 mb-2 ">
+        <li class="nav-item">
+          <a class="nav-link" href="#"><button type="button" class="btn btn-outline-secondary">Home</button></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#"><button type="button" class="btn btn-outline-secondary">Gallery</button></a>
+        </li>
+        <li class="nav-item dropdown">
+  <a class="nav-link" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown">
+    <button type="button" class="btn btn-outline-secondary dropdown-toggle">Memu</button></a> 
+   
+     <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                    <li><a class="dropdown-item" href="#">Coffee</a></li>
+                                    <li><a class="dropdown-item" href="#">Espresso</a></li>
+                                    <li>
+                                        <hr class="dropdown-divider">
+                                    </li>
+                                    <li><a class="dropdown-item" href="#">Cold Brew</a></li>
+                                    <li><a class="dropdown-item" href="#">Cappuccino</a></li>
+                                    <li><a class="dropdown-item" href="#">Mocha</a></li>
+                                    <li><a class="dropdown-item" href="#">More...</a></li>
+                                </ul>
+        <li class="nav-item">
+          <a class="nav-link" href="#"><button type="button" class="btn btn-outline-secondary">Event</button></a>
+        </li> 
+      </ul>
+        <form class="d-flex">
+        <input class="form-control me-2" type="text" placeholder="Search">
+        <button class="btn btn-secondary me-2" type="button">Search</button>
+        <button class="btn btn-outline-secondary" data-bs-toggle="modal" data-bs-target="#loginModal" type="button">Login</button>
+      </form>
+    </div>
+     </div>
+   </nav>
+ <div class="modal fade" id="loginModal" tabindex="-1">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <!-- Header -->
+      <div class="modal-header">
+        <h5 class="modal-title">Login</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <!-- Body -->
+      <div class="modal-body">
+        <form>
+
+          <div class="mb-3">
+            <label class="form-label">Email</label>
+            <input type="email" class="form-control" placeholder="Enter email">
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Password</label>
+            <input type="password" class="form-control" placeholder="Enter password">
+          </div>
+          <div class="mb-3">
+            <input type="checkbox" class="form-check-input ms-2">
+            <label class="form-label">Remember me</label>
+          </div>
+        </form>
+      </div>
+      <!-- Footer -->
+      <div class="modal-footer">
+        <button class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button class="btn btn-success">Login</button>
+      </div>
+    </div>
+  </div>
+</div>
+   </header>
+<main> 
+  
+<div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel" style="height: 100vh;">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" aria-label="Slide 1" class="active"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="3" aria-label="Slide 4"></button>
+            </div>
+            <div class="carousel-inner h-100 ">
+                <div class="carousel-item h-100 active">
+                    <img src="image/two-steaming-coffee-cups-placed-rustic-wooden-table-against-background-greenery-hot-backdrop-lush-green-plants-328770944.webp" class="dark-image d-block w-100 h-100" alt="...">
+                    <div class="carousel-caption d-block">
+                        <div class="overlay w-75 mx-auto rounded p-3 border border-light" style="background-color: rgba(5, 5, 5, 0.664);">
+                            <h4 class="fs-5 fs-md-3 text-light">COFFEE</h4>
+                            <p class="fs-7 fs-md-5 text-light">Coffee is absolutely amazing!💛 Because great coffee makes great moments.</p>
+                            <button class="btn btn-outline-warning me-2 text-light">Order</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item h-100 ">
+                    <img src="image/scale.webp" class="d-block w-100 h-100">
+                    <div class="carousel-caption d-block">
+                        <div class="overlay w-75 mx-auto rounded p-3 border border-light" style="background-color: rgba(5, 5, 5, 0.664);">
+                            <h4 class="fs-5 fs-md-3 text-light">TEA</h4>
+                            <p class="fs-7 fs-md-5 text-light">📍 Visit us today and enjoy a calm, cozy atmosphere.</p>
+                            <button class="btn btn-outline-warning me-2 text-light">Order</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item h-100">
+                    <img src="image/istockphoto-1902671994-612x612.jpg" class="d-block w-100 h-100" alt="..." style="background-color: rgba(5, 5, 5, 0.664);">
+                    <div class="carousel-caption d-block">
+                        <div class="overlay w-75 mx-auto rounded p-3 border border-light" style="background-color: rgba(5, 5, 5, 0.664);">
+                            <h4 class="fs-5 fs-md-3">CAPPUCCINO</h4>
+                            <p class="fs-7 fs-md-5">Enjoy the rich, smooth taste of our signature Cappuccino at Coffee Shop.</p>
+                            <button class="btn btn-outline-warning me-2 text-light">Order</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item h-100">
+                    <img src="image/music-for-coffee-shop.jpg" class="d-block w-100 h-100" alt="..." style="background-color: rgba(5, 5, 5, 0.664);">
+                    <div class="carousel-caption d-block">
+                        <div class="overlay w-75 mx-auto rounded p-3 border border-light" style="background-color: rgba(5, 5, 5, 0.664);">
+                            <h4 class="fs-5 fs-md-3">COFFEE SHOP DRINKS</h4>
+                            <p class="fs-7 fs-md-5">we serve a wide variety of delicious drinks crafted to brighten your day.</p>
+                            <button class="btn btn-outline-warning me-2 text-light">Order</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" style="margin-bottom: 70px" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev" >
+                <span class="carousel-control-prev-icon "></span>
+            </button>
+            <button class="carousel-control-next" style="margin-bottom: 70px;" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+        <div class="d-flex flex-column position-fixed top-50 end-0 translate-middle-y me-2 gap-3 icons opacity-20">
+            <a href="#" ><i class="fa-brands fa-square-facebook fa-2x"></i></a>
+            <a href="#"><i class="fab fa-twitter-square  fa-2x"></i></a>
+            <a href="#"><i class="fab fa-whatsapp-square  fa-2x"></i></a>
+            <a href="#"><i class="fab fa-instagram-square  fa-2x"></i></a>
+            <a href="#"><i class="fab fa-linkedin  fa-2x"></i></a>
+        </div>     
+   </main>  
+    <section>
+          <div class="container-fluid p-3 rounded" style="background: linear-gradient(to bottom,rgb(169, 243, 248),rgb(238, 238, 238));">
+            <h3 class="text-center move-right-to-left" style="color: var(--primary-color);"><b>Welcome in Costa Coffee</b></h3>
+            <p class="text-black move-right-to-left">Coffee shops offer a huge variety of drinks, from strong espresso bases like Macchiatos and Cortados to milkier options like Lattes, Cappuccinos, and Flat Whites, plus cold choices like Iced Lattes, Cold Brews, and blended Frappes, often customized with syrups (vanilla, caramel, mocha) or alternative milks (oat, almond) for sweet or rich, non-dairy options. </p>
+                <button type="button" class="btn btn-secondary text-light move-right-to-left">Learn More</button>
+          </div>
+          <hr>
+          <div class="container-fluid p-5 rounded" style="background: linear-gradient(to bottom,rgb(169, 243, 248),rgb(238, 238, 238));">
+            <h3 class="text-black  text-center move-right-to-left"><i><b>The Most Famous Drinks In Our Coffee Shop</b></i></h3>
+        </div>
+     <div class="accordion mt-4" id="accordionModel3">
+  <div class="accordion-item">
+    <button class="accordion-button text-black border border-secondary  border border-bottom-0" style="background-color: rgb(216, 239, 243);" data-bs-toggle="collapse" data-bs-target="#m3one">
+      Hot Drinks
+    </button>
+    <div id="m3one" class="accordion-collapse collapse">
+      <div class="accordion-body">Hot coffee is first brewed using water between 195°F and 205°F (90°C–96°C) to ensure optimal flavor extraction. It is then cooled to a safer and more enjoyable serving temperature such as Drip/Brewed Coffee,Espresso,Milk-based drinks (Lattes, Cappuccinos),"Kids Temp" / Lukewarm </div>
+    </div>
+  </div>
+
+  <div class="accordion-item">
+    <button class="accordion-button text-black border border-secondary" style="background-color: rgb(216, 239, 243);" data-bs-toggle="collapse" data-bs-target="#m3two">
+     Cold Drinks
+    </button>
+    <div id="m3two" class="accordion-collapse collapse">
+      <div class="accordion-body">Cold coffee drinks are typically served refrigerated or over ice such as Iced Coffee/Latte,Cold Brew,Frappés/Blended Drinks.</div>
+    </div>
+  </div>
+
+  <div class="accordion-item">
+    <button class="accordion-button text-black border border-secondary border border-top-0" style="background-color: rgb(216, 239, 243);"  data-bs-toggle="collapse" data-bs-target="#m3three">
+     Popular Coffee Shop Foods
+    </button>
+    <div id="m3three" class="accordion-collapse collapse">
+      <div class="accordion-body">People eat all sorts of things in coffee shops, from quick pastries like muffins & croissants, hearty breakfast items like avocado toast & breakfast burritos, savory lunch options such as sandwiches, wraps & soups, to sweet treats like cakes, donuts & puddings, with many cafes offering fresh, healthy choices like yogurt parfaits & salads to go with their coffee. </div>
+    </div>
+  </div>
+</div><hr>
+</section> 
+<section>
+  <div class="container-fluid rounded p-4 " style="background: linear-gradient(to bottom,rgb(169, 243, 248),rgb(238, 238, 238));">
+            <h3 class="text-black  text-center move-right-to-left"><i><b>Translate from Arabic to English</b></i></h3>
+        </div>
+<div class="container-fluid rounded p-3" style="background: linear-gradient(to bottom,rgb(169, 243, 248),rgb(238, 238, 238));">
+            <span class="text-danger fs-4"><b>Write And Translate</b></span>
+            <span class="fs-4" style="color: var(--primary-color);"><b>&nbsp; Press Here</b></span><br>
+            <button type="button" class="btn btn-secondary text-light copyBtn" data-bs-toggle="modal" data-bs-target="#myModal">
+                Copy
+            </button>
+              <br><br>
+        <!-- The Modal -->
+<div class="modal" id="myModal">
+  <div class="modal-dialog">
+    <div class="modal-content">
+
+      <!-- Modal Header -->
+      <div class="modal-header">
+        <h4 class="modal-title">Coffee Shop</h4>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <!-- Modal body -->
+      <div class="modal-body">
+        The message Copied..
+      </div>
+
+      <!-- Modal footer -->
+      <div class="modal-footer">
+        <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Close</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+           <textarea class="rounded mt-2 w-100 p-2" style="height: 150px;" placeholder="translate:"></textarea>
+        </div>
+        <hr>
+         <div class="container-fluid rounded p-4 " style="background: linear-gradient(to bottom,rgb(169, 243, 248),rgb(238, 238, 238));">
+            <h3 class="text-black  text-center move-right-to-left"><i><b>Translate from Arabic to Fresh</b></i></h3>
+        </div>
+<div class="container-fluid rounded p-3" style="background: linear-gradient(to bottom,rgb(169, 243, 248),rgb(238, 238, 238));">
+            <span class="text-danger fs-4"><b>Write And Translate</b></span>
+            <span class="fs-4" style="color: var(--primary-color);"><b>&nbsp; Press Here</b></span><br>
+            <button type="button" class="btn btn-secondary text-light copyBtn" data-bs-toggle="modal" data-bs-target="#myModal">
+                Copy
+            </button>
+              <br><br>
+        <!-- The Modal -->
+<div class="modal" id="myModal">
+  <div class="modal-dialog">
+    <div class="modal-content">
+
+      <!-- Modal Header -->
+      <div class="modal-header">
+        <h4 class="modal-title">Coffee Shop</h4>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <!-- Modal body -->
+      <div class="modal-body">
+        The message Copied..
+      </div>
+
+      <!-- Modal footer -->
+      <div class="modal-footer">
+        <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Close</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+           <textarea class="rounded mt-2 w-100 p-2" style="height: 150px;" placeholder="translate:"></textarea>
+        </div>
+<hr>
+         <div class="container-fluid rounded p-4 " style="background: linear-gradient(to bottom,rgb(169, 243, 248),rgb(238, 238, 238));">
+            <h3 class="text-black  text-center move-right-to-left"><i><b>Translate from Arabic to German</b></i></h3>
+        </div>
+<div class="container-fluid rounded p-3" style="background: linear-gradient(to bottom,rgb(169, 243, 248),rgb(238, 238, 238));">
+            <span class="text-danger fs-4"><b>Write And Translate</b></span>
+            <span class="fs-4" style="color: var(--primary-color);"><b>&nbsp; Press Here</b></span><br>
+            <button type="button" class="btn btn-secondary text-light copyBtn" data-bs-toggle="modal" data-bs-target="#myModal">
+                Copy
+            </button>
+              <br><br>
+        <!-- The Modal -->
+<div class="modal" id="myModal">
+  <div class="modal-dialog">
+    <div class="modal-content">
+
+      <!-- Modal Header -->
+      <div class="modal-header">
+        <h4 class="modal-title">Coffee Shop</h4>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <!-- Modal body -->
+      <div class="modal-body">
+        The message Copied..
+      </div>
+
+      <!-- Modal footer -->
+      <div class="modal-footer">
+        <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Close</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+           <textarea class="rounded mt-2 w-100 p-2" style="height: 150px;" placeholder="translate:"></textarea>
+        </div>
+        <hr>
+</section> 
+<section>
+  <div class="container-fluid" style="background-image: url(image/How_To_Start_A_Coffee_Shop_-_article_image.jpg); height: 350px; background-size: cover; background-position: center; background-attachment: fixed; background-repeat: no-repeat;">
+        </div>
+        <div class="container-fluid rounded p-4 mt-5" style="background-color: rgb(204, 240, 247);">
+            <h3 class="text-black  text-center"><i><b>..Popular Drinks in our Coffee Shop..</b></i></h3>
+        </div>
+        <div class="container my-5">
+          <div class="row g-4 justify-content-center">
+  <div class="col-sm-4 col-8">
+    <div class="card h-70 important-card"style="box-shadow:7px 7px 10px 3px rgb(150,150,150);">
+    <img class="card-img-top p-2 mx-auto" src="image/espresso-coffee-recipe022.webp" alt="Card image"style="height:250px;">
+    <div class="card-body">
+      <h4 class="card-title">Espresso</h4>
+      <p class="card-text">Espresso is a concentrated coffee shot made by forcing hot water through fine grounds.</p>
+      <a href="#" class="btn btn-primary">Order</a>
+    </div></div> </div>
+  <div class="col-sm-4 col-8"> 
+    <div class="card h-70 important-card"style="box-shadow:7px 7px 10px 3px rgb(150,150,150);">
+    <img class="card-img-top p-2 mx-auto" src="image/original-15.jpeg" alt="Card image"style="height:250px;">
+    <div class="card-body">
+      <h4 class="card-title">Macchiato</h4>
+      <p class="card-text">A macchiato is an espresso with a dash of milk/foam,balancing with creamy texture.</p>
+      <a href="#" class="btn btn-primary">Order</a>
+    </div></div> </div>
+  <div class="col-sm-4 col-8"> 
+    <div class="card h-70 important-card"style="box-shadow:7px 7px 10px 3px rgb(150,150,150);">
+    <img class="card-img-top p-2 mx-auto" src="image/images (1).jpg" alt="Card image"style="height:250px;">
+    <div class="card-body">
+      <h4 class="card-title">Cappuccino</h4>
+      <p class="card-text">cappuccino involves layering espresso, steamed milk, and foam,focusing on milk.</p>
+      <a href="#" class="btn btn-primary">Order</a>
+    </div></div></div>
+</div>
+     <div class="row g-4 my-4 justify-content-center">
+  <div class="col-sm-4 col-8">
+    <div class="card h-70 important-card"style="box-shadow:7px 7px 10px 3px rgb(150,150,150);">
+    <img class="card-img-top p-2 mx-auto" src="image/Marocchino-Coffee-1.jpg" alt="Card image"style="height:250px;">
+    <div class="card-body">
+      <h4 class="card-title">Marocchino</h4>
+      <p class="card-text">A Marocchino coffee is a rich, layered Italian drink featuring chocolate (often powder).</p>
+      <a href="#" class="btn btn-primary">Order</a>
+    </div></div> </div>
+  <div class="col-sm-4 col-8">
+    <div class="card h-70 important-card"style="box-shadow:7px 7px 10px 3px rgb(150,150,150);">
+    <img class="card-img-top p-2 mx-auto" src="image/eb70f4ed08cf739b2f7d985268db0049-caffe-latte-macchiato.jpg" alt="Card image"style="height:250px;">
+    <div class="card-body">
+      <h4 class="card-title">Latte macchiato</h4>
+      <p class="card-text">A Latte Macchiato is a layered coffee made by pouring espresso into steamed.</p>
+      <a href="#" class="btn btn-primary">Order</a>
+    </div></div></div>
+  <div class="col-sm-4 col-8">
+    <div class="card h-70 important-card"style="box-shadow:7px 7px 10px 3px rgb(150,150,150);">
+    <img class="card-img-top p-2 mx-auto" src="image/Caffe_corretto_panna.webp" alt="Card image"style="height:250px;">
+    <div class="card-body">
+      <h4 class="card-title">Corretto</h4>
+      <p class="card-text">Corretto is an Italian coffee:a shot of espresso with a splash of liquor to add warmth.</p>
+      <a href="#" class="btn btn-primary">Order</a>
+    </div></div>
+  </div>
+</div>
+     <div class="row g-4 my-4 justify-content-center  ">
+  <div class="col-sm-4 col-8"> 
+     <div class="card h-70 important-card"style="box-shadow:7px 7px 10px 3px rgb(150,150,150);">
+    <img class="card-img-top p-2 mx-auto" src="image/recipe-for-coffee-romano.jpg" alt="Card image"style="height:250px;">
+    <div class="card-body">
+      <h4 class="card-title">Romano</h4>
+      <p class="card-text">Espresso Romano, which is espresso with a lemon twist for brightness.</p>
+      <a href="#" class="btn btn-primary">Order</a>
+    </div></div></div>
+  <div class="col-sm-4 col-8"> 
+     <div class="card h-70 important-card"style="box-shadow:7px 7px 10px 3px rgb(150,150,150);">
+    <img class="card-img-top p-2 mx-auto" src="image/flatten.jpg" alt="Card image"style="height:250px;">
+    <div class="card-body">
+      <h4 class="card-title">Freddo</h4>
+      <p class="card-text">A Freddo coffeeis a popular Greek iced coffee, made by blending hot espresso.</p>
+      <a href="#" class="btn btn-primary">Order</a>
+    </div></div></div>
+  <div class="col-sm-4 col-8">  
+    <div class="card h-70 important-card"style="box-shadow:7px 7px 10px 3px rgb(150,150,150);">
+    <img class="card-img-top p-2 mx-auto" src="image/Coffee-glace.jpg" alt="Card image"style="height:250px;">
+    <div class="card-body">
+      <h4 class="card-title">Glace</h4>
+      <p class="card-text">"Glace refers to a sweet, dessert-like iced coffee, often involving espresso, milk, ice.</p>
+      <a href="#" class="btn btn-primary">Order</a>
+    </div></div></div>
+</div>
+        </div>
+        <br>
+          <div class="container-fluid" style="background-image: url(image/cozy-coffee-shop-stockcake.webp); height: 350px; background-size: cover; background-position: center; background-attachment: fixed; background-repeat: no-repeat;"></div>
+          <hr>
+          <div class="container-fluid rounded py-4" style="background-color: rgb(241, 183, 183);">
+            <h3 class="text-black text-center"><i><b>...Thanks For...</b></i></h3>
+          </div>
+</section>    
+<section>
+<div class="container 5 px-5" style="margin-top:80px;">
+  <div class="row justify-content-center" style="gap:50px">
+    <div class="col-sm-3 col-8">
+      <div class="card bg-black picture-card" style="height: 250px;border-radius: 20px;">
+       <img class="card-img h-100" src="image/professional-business-manager-working-on-project-with-laptop-768x399.webp" alt="Card image" style="width:100%;border-radius: 20px;">
+       <div class="card-img-overlay h-100" style="background-color:rgba(73, 71, 71, 0.664);border-radius: 20px;">
+      <h4 class="card-title" style="font-size:16px;color: white;">Proud of our Staff</h4>
+      <p class="card-text" style="font-size:16px;color: white;">sep23,2025</p>
+      <img src="image/professional-business-manager-working-on-project-with-laptop-768x399.webp" alt="card image-1" class="rounded-pill border border-2 border-white"style="position:absolute;height:110px;width:90px;bottom:55px;left:20px;object-fit:cover;">
+      <a href="#" class="btn btn-primary" style="position:absolute;bottom: 8px;left: 10px;">See Profile</a>
+    </div>
+    </div></div>
+    <div class="col-sm-3 col-8">
+      <div class="card bg-black picture-card" style="height: 250px;border-radius: 20px;">
+       <img class="card-img h-100" src="image/man-with-crossed-arms_23-2147574164.avif" alt="Card image" style="width:100%;border-radius: 20px;">
+       <div class="card-img-overlay h-100" style="background-color:rgba(73, 71, 71, 0.664);border-radius: 20px;">
+      <h4 class="card-title" style="font-size:16px;color: white;">Proud of our Stafft</h4>
+      <p class="card-text" style="font-size:16px;color: white;">sep23,2025</p>
+      <img src="image/man-with-crossed-arms_23-2147574164.avif" alt="card image-1" class="rounded-pill border border-2 border-white"style="position:absolute;height:110px;width:95px;px;bottom:55px;left:20px;object-fit:cover;">
+      <a href="#" class="btn btn-primary" style="position:absolute;bottom: 8px;left: 10px;">See Profile</a>
+    </div>
+    </div></div>
+    <div class="col-sm-3 col-8">
+      <div class="card bg-black picture-card" style="height: 250px;border-radius: 20px;">
+       <img class="card-img h-100" src="image/owner.jpg" alt="Card image" style="width:100%;border-radius: 20px;">
+       <div class="card-img-overlay h-100" style="background-color:rgba(73, 71, 71, 0.664);border-radius: 20px;">
+      <h4 class="card-title" style="font-size:16px;color: white;">Proud of our Staff</h4>
+      <p class="card-text" style="font-size:16px;color: white;">sep23,2025</p>
+      <img src="image/owner.jpg" alt="card image-1" class="rounded-pill border border-2 border-white"style="position:absolute;height:110px;width:90px;bottom:55px;left:20px;object-fit:cover;">
+      <a href="#" class="btn btn-primary" style="position:absolute;bottom: 8px;left: 10px;">See Profile</a>
+    </div>
+    </div></div>
+  </div>
+</div>
+</section>
+<section>
+       <div class="container-fluid rounded py-4" style="background-color: rgb(170, 240, 240);margin-top:100px;">
+  <h3 class="text-center text-black" style="font-size: 30px;">Coffee Shop Branches</h3></div>
+  <div class="container-md px-0 px-md-3" style="margin-top:40px;max-width:1200px;background-color: white;">
+   <div class="card mb-5 w-100 px-3" style="box-shadow:5px 5px 10px 3px rgb(179, 246, 248);">
+    <div class="row g-0 h-100">
+      <div class="col-md-4 order-1 order-md-2 d-md-block d-none clip-path"> 
+        <div class="picture-image picture-image-1 min-vh-25 h-100"></div>
+      </div>
+        <div class="col-md-4 order-1 order-md-2 d-md-none d-block noclip-path">
+          <div class="picture-image picture-image-1"></div>
+        </div>
+        <div class="col-md-8 order-2 d-flex order-md-1">
+          <div class="card-body my-auto">
+            <h3 class="card-title text-warning fs-3">High Street Costa Coffee</h3>
+            <p class="card-text border-bottom border-4 border-warning pb-2 d-inline-block" style="font-size: 12px;">Costa Coffee, 132 High St, Watford</p>
+            <p class="card-text fs-6 d-none d-md-block">A High Street Coffee Coffee refers to the traditional coffee shop located on 132 High St, Watford — usually in city and town centres. These branches are part of coffee shop network, designed to serve both local communities and visitors as a comfortable place to drink coffee, meet, work, or relax. 
+Latterly.Description:
+These branches are located on main streets and in city centers.
+
+Features:
+
+Comfortable seating and warm atmosphere
+
+Full menu of hot coffee, iced drinks, and snacks
+
+Free Wi-Fi in many locations
+
+Suitable for friends, studying, or casual meetings
+
+Best for:
+Relaxing, socializing, or working for a short time.</p>
+            <p class="card-text d-md-none d-block" style="font-size:13px">A High Street Coffee Coffee refers to the traditional coffee shop located on 132 High St, Watford — usually in city and town centres. These branches are part of coffee shop network, designed to serve both local communities and visitors as a comfortable place to drink coffee, meet, work, or relax. 
+Latterly.Description:
+These branches are located on main streets and in city centers.
+
+Features:
+
+Comfortable seating and warm atmosphere
+
+Full menu of hot coffee, iced drinks, and snacks
+
+Free Wi-Fi in many locations
+
+Suitable for friends, studying, or casual meetings
+
+Best for:
+Relaxing, socializing, or working for a short time.</p>
+            <a href="#" class="special-button btn btn-warning text-light d-inline-block ms-auto mt-3 me-1 fs-6">📞 call</a>
+            <a href="#" class="special-button btn btn-warning text-light d-inline-block ms-auto mt-3 me-1 fs-6">🌍 location</a>
+            <a href="#" class="special-button btn btn-warning text-light d-inline-block ms-auto mt-3 fs-6">❔ Inquiry</a>
+          </div>
+        </div>
+    </div>
+   </div>
+    <div class="card mb-5 w-100 px-3" style="box-shadow:5px 5px 10px 3px rgb(179, 246, 248);">
+    <div class="row g-0 h-100">
+      <div class="col-md-4 order-1 order-md-1 d-md-block d-none clip-path-2"> 
+        <div class="picture-image picture-image-2 min-vh-25 h-100"></div>
+      </div>
+        <div class="col-md-4 order-1 order-md-1 d-md-none d-block noclip-path">
+          <div class="picture-image picture-image-2"></div>
+        </div>
+        <div class="col-md-8 order-2 d-flex order-md-1">
+          <div class="card-body my-auto">
+            <h3 class="card-title text-warning fs-3">Costa Coffee – High Holborn (London)</h3>
+            <p class="card-text border-bottom border-4 border-warning pb-2 d-inline-block" style="font-size: 12px;">21 High Holborn, London, WC1V 6BS </p>
+            <p class="card-text fs-6 d-none d-md-block">Costa Coffee on High Holborn in London:226 High Holborn, London WC1V 7DZ
+⭐ Rating: ~3.9 out of 5 based on ~115 Google reviews (average varies slightly by platform).Friendly & welcoming staff
+Many reviewers highlight good customer service, mentioning specific baristas by name and describing the staff as friendly and efficient. 
+Birdeye.Decent coffee & relaxed atmosphere
+Guests say the coffee quality is generally good and consistent, making it a pleasant spot for a coffee break. Some also find the café a nice place to meet and chat with friends. 
+Birdeye.Convenient location
+Located in a busy part of central London, it’s a common stop for commuters, shoppers, and locals needing a quick caffeine fix.</p>
+<p class="card-text d-md-none d-block" style="font-size:13px">Costa Coffee on High Holborn in London:226 High Holborn, London WC1V 7DZ
+⭐ Rating: ~3.9 out of 5 based on ~115 Google reviews (average varies slightly by platform).Friendly & welcoming staff
+Many reviewers highlight good customer service, mentioning specific baristas by name and describing the staff as friendly and efficient. 
+Birdeye.Decent coffee & relaxed atmosphere
+Guests say the coffee quality is generally good and consistent, making it a pleasant spot for a coffee break. Some also find the café a nice place to meet and chat with friends. 
+Birdeye.Convenient location
+Located in a busy part of central London, it’s a common stop for commuters, shoppers, and locals needing a quick caffeine fix.</p>
+            <a href="#" class="special-button btn btn-warning text-light d-inline-block ms-auto mt-3 me-1 fs-6"> 📞 call</a>
+            <a href="#" class="special-button btn btn-warning text-light d-inline-block ms-auto mt-3 me-1 fs-6"> 🌍 location</a>
+            <a href="#" class="special-button btn btn-warning text-light d-inline-block ms-auto mt-3 fs-6"> ❔ Inquiry</a>
+          </div>
+        </div>
+    </div>
+   </div>
+   <div class="card mb-5 w-100 px-3" style="box-shadow:5px 5px 10px 3px rgb(179, 246, 248);">
+    <div class="row g-0 h-100">
+      <div class="col-md-4 order-1 order-md-2 d-md-block d-none clip-path"> 
+        <div class="picture-image picture-image-3 min-vh-25 h-100"></div>
+      </div>
+        <div class="col-md-4 order-1 order-md-2 d-md-none d-block noclip-path">
+          <div class="picture-image picture-image-3"></div>
+        </div>
+        <div class="col-md-8 order-2 d-flex order-md-1">
+          <div class="card-body my-auto">
+            <h3 class="card-title text-warning fs-3">Costa Coffee – Southwark, London</h3>
+            <p class="card-text border-bottom border-4 border-warning pb-2 d-inline-block" style="font-size: 12px;">42-48 The Cut, Southwark, SE1 8LP</p>
+            <p class="card-text fs-6 d-none d-md-block">Costa Coffee (Southwark) London:3 Southwark St, London SE1 1RQ, UK.Good location & bustling spot
+Great for coffee breaks when exploring Southwark or near London Bridge — many people like its central location. 
+Friendly, efficient service often mentioned
+Several reviewers praise the staff for being friendly and serving quickly, especially during busy commute times. 
+Locaji.Nice atmosphere for socialising or a brief break
+Customers enjoy a relaxed vibe with seating and Wi-Fi, making it a decent place to sit, work on a laptop, or meet a friend.A few reviewers feel the coffee isn’t always consistent in strength or taste, which echoes broader feedback about Costa’s general quality across locations.</p>
+            <p class="card-text d-md-none d-block" style="font-size:13px">Costa Coffee (Southwark) London:3 Southwark St, London SE1 1RQ, UK.Good location & bustling spot
+Great for coffee breaks when exploring Southwark or near London Bridge — many people like its central location. 
+Friendly, efficient service often mentioned
+Several reviewers praise the staff for being friendly and serving quickly, especially during busy commute times. 
+Locaji.Nice atmosphere for socialising or a brief break
+Customers enjoy a relaxed vibe with seating and Wi-Fi, making it a decent place to sit, work on a laptop, or meet a friend.A few reviewers feel the coffee isn’t always consistent in strength or taste, which echoes broader feedback about Costa’s general quality across locations.</p>
+            <a href="#" class="special-button btn btn-warning text-light d-inline-block ms-auto mt-3 me-1 fs-6"> 📞 call</a>
+            <a href="#" class="special-button btn btn-warning text-light d-inline-block ms-auto mt-3 me-1 fs-6"> 🌍 location</a>
+            <a href="#" class="special-button btn btn-warning text-light d-inline-block ms-auto mt-3 fs-6"> ❔ Inquiry</a>
+          </div>
+        </div>
+    </div>
+   </div>
+   <div class="card mb-5 w-100 px-3" style="box-shadow:5px 5px 10px 3px rgb(179, 246, 248);">
+    <div class="row g-0 h-100">
+    <div class="col-md-4 order-1 order-md-1 d-md-block d-none clip-path-2"> 
+    <div class="picture-image picture-image-4 min-vh-25 h-100"></div>
+    </div>
+    <div class="col-md-4 order-1 order-md-1 d-md-none d-block noclip-path">
+    <div class="picture-image picture-image-4"></div>
+    </div>
+    <div class="col-md-8 order-2 d-flex order-md-1">
+    <div class="card-body my-auto">
+    <h3 class="card-title text-warning fs-3">Costa Drive Thru – Plymouth</h3>
+    <p class="card-text border-bottom border-4 border-warning pb-2 d-inline-block" style="font-size: 12px;">Marsh Mills Park, Longbridge Road, PL6 8LX</p>
+    <p class="card-text fs-6 d-none d-md-block">Costa Coffee Drive Thru – Plymouth:Unit 5, Drive Thru, 270 Plymouth Rd, Plymouth, Devon PL6 8ET, United Kingdom.At this location you’ll find the usual Costa menu — including:
+
+Hot coffee drinks (lattes, cappuccinos, Americano)
+
+Iced coffees and coolers
+
+Pastries, snacks, sandwiches, cakes
+
+Breakfast options and seasonal specials 
+
+
+⭐ Customer Rating
+
+This drive-thru branch has around a 4.2 / 5 star rating from online reviewers, with many customers liking the drinks and convenience.The drive-thru is conveniently located near Gateway Retail Park, a stop with parking, other shops and quick road access via the A38 Parkway and Marsh Mills roundabout — making it easy to reach by car.</p>
+    <p class="card-text d-md-none d-block" style="font-size:13px">Costa Coffee Drive Thru – Plymouth:Unit 5, Drive Thru, 270 Plymouth Rd, Plymouth, Devon PL6 8ET, United Kingdom.At this location you’ll find the usual Costa menu — including:
+
+Hot coffee drinks (lattes, cappuccinos, Americano)
+
+Iced coffees and coolers
+
+Pastries, snacks, sandwiches, cakes
+
+Breakfast options and seasonal specials 
+
+
+⭐ Customer Rating
+
+This drive-thru branch has around a 4.2 / 5 star rating from online reviewers, with many customers liking the drinks and convenience.The drive-thru is conveniently located near Gateway Retail Park, a stop with parking, other shops and quick road access via the A38 Parkway and Marsh Mills roundabout — making it easy to reach by car.</p>
+    <a href="#" class="special-button btn btn-warning text-light d-inline-block ms-auto mt-3 me-1 fs-6"> 📞 call</a>
+    <a href="#" class="special-button btn btn-warning text-light d-inline-block ms-auto mt-3 me-1 fs-6"> 🌍 location</a>
+    <a href="#" class="special-button btn btn-warning text-light d-inline-block ms-auto mt-3 fs-6"> ❔ Inquiry</a>
+    </div>
+    </div>
+    </div>
+  </div>
+</section>
+<section>
+  <div class="container w-75" style="margin-top: 100px;">
+    <div class="row justify-content-center">
+      <div class="col-sm-6 col-md-4 col-lg-3 mb-4 d-flex justify-content-center">
+        <div class="card border-secondary card-2" style="width:10rem;height: 180px;box-shadow:7px 7px 10px 3px rgb(150, 150, 150);">
+          <div class="card-body text-center">
+            <h4 class="card-title fs-6" style="color:slategray ;"><b><i>Subscribe Now</i></b></h4>
+           <img src="image/vibrant-d-whatsapp-logo-glossy-green-sphere-ideal-digital-communication-social-media-visuals-glossy-d-whatsapp-405968236.webp" alt="" class="img-fluid d-block mx-auto " style="width: 70px; height: 70px;margin-top: 16px; ">
+            <br>
+            <a href="#" class="d-inline-block ">Go To Link</a>
+          </div>
+        </div>
+      </div>
+       <div class="col-sm-6 col-md-4 col-lg-3 mb-4 d-flex justify-content-center">
+        <div class="card border-secondary card-2" style="width:10rem;height:180px;box-shadow:7px 7px 10px 3px rgb(150, 150, 150);">
+          <div class="card-body text-center">
+            <h4 class="card-title fs-6" style="color:slategray ;"><b><i>Subscribe Now</i></b></h4>
+             <img src="image/free-instagram-3d-icon-png-download-8250237.webp" alt="" class="img-fluid d-block mx-auto " style="width: 70px; height: 70px;margin-top: 16px; ">
+            <br>
+            <a href="#" class="d-inline-block ">Go To Link</a>
+          </div>
+        </div>
+      </div>
+       <div class="col-sm-6 col-md-4 col-lg-3 mb-4 d-flex justify-content-center">
+        <div class="card border-secondary card-2" style="width:10rem;height:180px;box-shadow:7px 7px 10px 3px rgb(150, 150, 150);">
+          <div class="card-body text-center">
+            <h4 class="card-title fs-6" style="color:slategray ;"><b><i>Subscribe Now</i></b></h4>
+          <img src="image/vinnytsia-ukraine-april-popular-social-media-logo-icon-linkedin-vector-design-realistic-editorial-sign-337432717.webp" alt="" class="img-fluid d-block mx-auto " style="width: 70px; height: 70px;margin-top: 16px; ">
+            <br>
+            <a href="#" class="d-inline-block ">Go To Link</a>
+          </div>
+        </div>
+      </div>
+       <div class="col-sm-6 col-md-4 col-lg-3 mb-4 d-flex justify-content-center">
+        <div class="card border-secondary card-2" style="width:10rem;height:180px;box-shadow:7px 7px 10px 3px rgb(150, 150, 150);">
+          <div class="card-body text-center">
+            <h4 class="card-title fs-6" style="color:slategray ;"><b><i>Subscribe Now</i></b></h4>
+             <img src="image/twitter 2.jpg" alt="" class="img-fluid d-block mx-auto" style="width: 70px; height: 70px;margin-top: 16px; ">
+            <br>
+            <a href="#" class="d-inline-block ">Go To Link</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div> 
+  <br>
+</section>
+<footer>
+        <div class="container-fluid" style="margin-top: 100px; background-color: rgb(0, 0, 0);">
+            <br>
+            <hr style="color: white;">
+            <div class="container py-3 d-none d-sm-block">
+                <div class="row text-center align-items-center mb-2">
+                    <div class="col-sm-4">
+                        <img src="image/images1111.png" alt="" style="width:100px;height:100px;border-radius: 6px;">
+                        <div class="fs-5" style="color:rgb(219, 231, 243); margin-top:10px;">
+                            <b><i>Excellent Company</i></b>
+                        </div>
+                    </div>
+                    <div class="col-sm-4">
+                        <img src="image/images1111.png" alt="" style="width:100px;height:100px;border-radius: 6px;">
+                        <div class="fs-5" style="color:rgb(219, 231, 243); margin-top:10px;">
+                            <b><i>Important Links</i></b>
+                        </div>
+                    </div>
+                    <div class="col-sm-4">
+                        <img src="image/images1111.png" alt="" style="width:100px;height:100px;border-radius: 6px;">
+                        <div class="fs-5" style="color:rgb(219, 231, 243); margin-top:10px;">
+                            <b><i>Vision</i></b>
+                        </div>
+                    </div>
+                </div>
+                <hr style="border-color:#5a6670; margin: 8px 0;">
+                <div class="row text-center mt-2">
+                    <div class="col-sm-4">
+                        <p style="color:rgb(219, 231, 243); margin:2px 0;">Tel:+44 333 003 5883</p>
+                        <p style="color:rgb(219, 231, 243); margin:2px 0;">Country: England</p>
+                        <p style="color:rgb(219, 231, 243); margin:2px 0;">E-mail:<a href="#" style="color:rgb(219, 231, 243);  text-decoration: none;display:inline;"> costagourmetdeli@gmail.com </a></p>
+                    </div>
+                    <div class="col-sm-4">
+                        <a href="#" style="color:rgb(219, 231, 243); margin:2px 0;text-decoration:none;display: block;">Visit Us</a>
+                        <a href="#" style="color:rgb(219, 231, 243); margin:2px 0;text-decoration:none;display: block;">Take A Look</a>
+                        <a href="#" style="color:rgb(219, 231, 243); margin:2px 0;text-decoration:none;display: block;">Your Health Is More Important</a>
+                    </div>
+                    <div class="col-sm-4">
+                        <a href="#" style="color:rgb(219, 231, 243); margin:2px 0;text-decoration:none;display: block;">Services For All</a>
+                        <a href="#" style="color:rgb(219, 231, 243); margin:2px 0;text-decoration:none;display: block;">Provide Best Services</a>
+                        <a href="#" style="color:rgb(219, 231, 243); margin:2px 0;text-decoration:none;display: block;">You Will Be Better Than Before</a >
+                    </div>
+                </div>
+            </div>
+            <div class="container py-4 d-block d-sm-none">
+                <div class="row text-center mb-3 d-block d-sm-none">
+                    <div class="col-12">
+                        <img src="image/images1111.png" style="width:100px;height:100px;border-radius: 6px;">
+                        <div class="fs-5" style="color:rgb(219, 231, 243); margin-top:10px;">
+                            <b><i>Good Company</i></b>
+                        </div>
+                        <p style="color:rgb(219, 231, 243); margin-top:8px;">Tel:+44 333 003 5883</p>
+                        <p style="color:rgb(219, 231, 243);">Country: England</p>
+                        <p style="color:rgb(219, 231, 243);">E-mail:<a href="#" style="color:rgb(219, 231, 243); text-decoration: none;display:inline;"> costagourmetdeli@gmail.com </a></p>
+                        <hr style="border-color:#5a6670;">
+                    </div>
+                </div>
+                <div class="row text-center mb-3 d-block d-sm-none">
+                    <div class="col-12">
+                        <img src="image/images1111.png" style="width:100px;height:100px;border-radius: 6px;">
+                        <div class="fs-5" style="color:rgb(219, 231, 243); margin-top:10px;">
+                            <b><i>Important Links</i></b>
+                        </div>
+                        <a href="#" style="color:rgb(219, 231, 243); margin-top:8px;text-decoration: none;display: block;">Visit Us</p>
+                        <a href="#" style="color:rgb(219, 231, 243);text-decoration: none;display: block;">Take A Look</p>
+                        <a href="#" style="color:rgb(219, 231, 243);text-decoration: none;display: block;">Your Health Is More Important</p>
+                        <hr style="border-color:#e9eef1;">
+                    </div>
+                </div>
+                <div class="row text-center mb-3 d-block d-sm-none">
+                    <div class="col-12">
+                        <img src="image/images1111.png" style="width:100px;height:100px;border-radius: 6px;">
+                        <div class="fs-5" style="color:rgb(219, 231, 243); margin-top:10px;">
+                            <b><i>Vision</i></b>
+                        </div>
+                        <p style="color:rgb(219, 231, 243); margin-top:8px;">Services For All</p>
+                        <p style="color:rgb(219, 231, 243);">Provide Best Services</p>
+                        <p style="color:rgb(219, 231, 243);">You Will Be Better Than Before</p>
+                    </div>
+                </div>
+            </div>
+            <hr style="margin:10px 0;">
+            <h5 class="text-center text-warning" style="margin: 0;">
+                <b>© 2026 FoodExpress. All Rights Reserved. Designed By Eng/ Mostafa Samir</b>
+            </h5><br>
+            <div class="text-center">
+  <div class="spinner-grow text-muted"></div>
+  <div class="spinner-grow text-primary"></div>
+  <div class="spinner-grow text-success"></div>
+  <div class="spinner-grow text-info"></div>
+  <div class="spinner-grow text-warning"></div>
+  <div class="spinner-grow text-danger"></div>
+  <div class="spinner-grow text-secondary"></div>
+  <div class="spinner-grow text-dark"></div>
+  <div class="spinner-grow text-light"></div>
+</div>
+<br>
+        </div>
+    </footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

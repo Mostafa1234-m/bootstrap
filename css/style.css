@@ -1,0 +1,167 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    transition: all 0.1s linear;
+}
+html,
+body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    overflow-x: hidden;
+}
+body{
+    font-family: 'Jost', sans-serif;
+}
+.icons {
+ width: 40px;
+   right: 0;
+    margin-right: 0.2rem;
+    position: fixed;
+    top: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    z-index:9;
+}
+:root {
+    --primary-color: #111111;
+    --secondary-color: #fffcfc;
+}
+.center_home {
+    background-image: url(../image/1.jpg);
+    background-position: center center;
+    background-size:cover;
+}
+
+.icons a i {
+    transition: 0.2s ease;
+  color: rgb(23, 175, 235);
+  border-radius: 3px;
+}
+
+.icons a:hover i {
+    opacity: 0.4;
+}
+.important-card {
+    position: relative;
+}
+.dark-image{
+    filter: brightness(90%);
+}
+.important-card::before {
+    position: absolute;
+    content: "";
+    width: 0;
+    height: 0;
+    bottom: 0;
+    right: 0;
+    background: rgba(248, 201, 60, 0.2);;
+    z-index: 1;
+    transition: all 0.6s ease;
+    opacity: 0;
+}
+.important-card:hover::before {
+    width: 100%;
+    height: 100%;
+    opacity: 0.9;
+}
+.important-card::after {
+    position: absolute;
+    content: "";
+    width: 0;
+    height: 0;
+    top: 0;
+    left: 0;
+    background: rgba(248, 201, 60, 0.2);;
+    z-index: 1;
+    transition: all 0.6s ease;
+    opacity: 0;
+}
+.important-card:hover::after {
+    width: 100%;
+    height: 100%;
+    opacity: 0.9;
+}
+.col_yellow {
+    color: var(--yellow) !important;
+}
+.picture-card{
+    transition: 0.5s;
+    cursor: pointer;
+}
+.picture-card:hover{
+    transform: scale(0.9);
+}
+.clip-path{
+    position: relative;
+    clip-path: polygon(0 0,100% 0,100% 100%,15% 100%);
+    overflow: hidden;
+    transition: 0.4s;
+}
+.picture-image{
+    width: 100%;
+    height: 100%;
+    min-height: 250px;
+    background-position: center;
+    background-size: cover;
+    transition: 0.5s;
+}
+.picture-image-1{
+    background-image:url(../image/really-good-service\ \(1\).jpg);
+}
+.picture-image-2{
+    background-image:url(../image/348s.jpg);
+}
+.picture-image-3{
+    background-image:url(../image/140424_costasouthwark.jpg);
+}
+.picture-image-4{
+    background-image:url(../image/costa-drive-thru-Edwalton-Nottingham.png);
+}
+
+.noclip-path{
+    position: relative;
+    overflow: hidden;
+    height: 330px;
+}
+.special-button:hover{
+    background-color: rgb(12, 12, 12);
+    border: none;
+}
+.card:hover .picture-image {
+    transform: scale(1.05);
+}
+.clip-path-2{
+     position: relative;
+    clip-path: polygon(0 0, 100% 0, 85% 100%, 0 100%);
+    overflow: hidden;
+    transition: 0.4s;
+}
+.card-2{
+    transition: 0.4s;
+}
+.card-2:hover{
+    cursor: pointer;
+    transform: scale(1.05);
+}
+.img-fluid{
+    width: 100px;
+    height: 100px;
+}
+.move-right-to-left{
+  position: relative;
+  animation: moveRTL 3s ease-in-out forwards;
+}
+
+@keyframes moveRTL {
+  from {
+    right: -300px;
+    opacity: 0;
+  }
+  to {
+    right: 0;
+    opacity: 1;
+  }
+}
